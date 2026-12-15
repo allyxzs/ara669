@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+<rect width="720" height="440" fill="#e8dcc4"/>
+<rect x="70" y="60" width="580" height="330" rx="10" fill="#8a5a33" stroke="#5b3a22" stroke-width="8"/>
+<line x1="78" y1="110" x2="642" y2="110" stroke="#6f4525" stroke-width="3"/>
+<line x1="78" y1="156" x2="642" y2="156" stroke="#6f4525" stroke-width="3"/>
+<line x1="78" y1="202" x2="642" y2="202" stroke="#6f4525" stroke-width="3"/>
+<line x1="78" y1="248" x2="642" y2="248" stroke="#6f4525" stroke-width="3"/>
+<line x1="78" y1="294" x2="642" y2="294" stroke="#6f4525" stroke-width="3"/>
+<line x1="78" y1="340" x2="642" y2="340" stroke="#6f4525" stroke-width="3"/>
+<line x1="78" y1="386" x2="642" y2="386" stroke="#6f4525" stroke-width="3"/>
+<rect x="230" y="92" width="260" height="16" rx="8" fill="#2e1c0e"/>
+<text x="360" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#f7ead2">Ponte de Reviews</text>
+<text x="360" y="176" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#e8dcc0">8 bilhetes na caixa · 1 duplicata(s) removida(s) · média 3.17/5</text>
+<rect x="120" y="196" width="480" height="38" fill="#fffaf0" stroke="#cbb27f"/>
+<text x="136" y="221" font-family="Georgia,serif" font-size="16" fill="#3d2a18">Diego · pesquisa NPS · nota 1.00/5</text>
+<text x="584" y="222" text-anchor="end" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#a33327">urgência 100</text>
+<rect x="120" y="242" width="480" height="38" fill="#fffaf0" stroke="#cbb27f"/>
+<text x="136" y="267" font-family="Georgia,serif" font-size="16" fill="#3d2a18">Roberto · Google · nota 1.00/5</text>
+<text x="584" y="268" text-anchor="end" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#a33327">urgência 100</text>
+<rect x="120" y="288" width="480" height="38" fill="#fffaf0" stroke="#cbb27f"/>
+<text x="136" y="313" font-family="Georgia,serif" font-size="16" fill="#3d2a18">Paula · Booking · nota 2.00/5</text>
+<text x="584" y="314" text-anchor="end" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#b07a1e">urgência 64</text>
+<rect x="120" y="334" width="480" height="38" fill="#fffaf0" stroke="#cbb27f"/>
+<text x="136" y="359" font-family="Georgia,serif" font-size="16" fill="#3d2a18">Seu Jorge · Mercado Livre · nota 3.00/5</text>
+<text x="584" y="360" text-anchor="end" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#b07a1e">urgência 41</text>
+<text x="360" y="424" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#7a5c3e">ARA 669 · escalas normalizadas, tudo local</text>
+</svg>
